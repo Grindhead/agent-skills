@@ -75,6 +75,7 @@ skills/*
 !skills/setup-pstack/
 !skills/setup-ts-deep-modules/
 !skills/show-me-your-work/
+!skills/software-factory/
 !skills/supabase/
 !skills/supabase-postgres-best-practices/
 !skills/swarm/

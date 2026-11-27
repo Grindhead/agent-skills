@@ -8,7 +8,7 @@ They follow the open [Agent Skills](https://agentskills.io) format, so they work
 
 | Source | Skills | License |
 | --- | --- | --- |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | 39 engineering, productivity and writing skills, such as `tdd`, `code-review`, `diagnosing-bugs`, `grill-me` and `to-spec` | MIT |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | 39 current engineering, productivity and writing skills plus the retained `resolving-merge-conflicts` skill, such as `tdd`, `code-review`, `diagnosing-bugs`, `grill-me` and `to-spec` | MIT |
 | [pstack](https://github.com/cursor/plugins/tree/main/pstack) by poteto (Lauren Tan) | 51 skills, including `poteto-mode`, `how`, `why`, `blast-radius`, `unslop` and the `principle-*` set, plus the [pstack guide](docs/guide/README.md) | MIT |
 | [supabase/agent-skills](https://github.com/supabase/agent-skills) | `supabase`, `supabase-postgres-best-practices` | MIT |
 | [vercel-labs/skills](https://github.com/vercel-labs/skills) | `find-skills` | MIT |
@@ -21,6 +21,7 @@ Full license texts are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 - Matt Pocock and pstack both ship `tdd` and `teach`. Matt's keep the plain names. pstack's are renamed `pstack-tdd` and `pstack-teach`, and the pstack skills and guide that mention them point at the new names.
 - pstack's `poteto-mode` and `make-bot-ui` use names with spaces upstream ("Poteto Mode", "Make Bot UI"), which some agents can't invoke. Here they're kebab-case to match their folders.
 - The pstack guide lives in `docs/guide/` so the links from `poteto-help` resolve.
+- Matt Pocock's 39 current skills match upstream commit [`6f7f7831a625f040a8e06a0e7954826b87ce775a`](https://github.com/mattpocock/skills/commit/6f7f7831a625f040a8e06a0e7954826b87ce775a), downloaded on 2026-11-27. The older `resolving-merge-conflicts` skill is retained for existing callers.
 
 ## Install
 
@@ -31,6 +32,8 @@ git clone https://github.com/Grindhead/agent-skills.git ~/.agents
 ```
 
 If you already have a `~/.agents` folder, clone somewhere else and copy or link the `skills/` folders you want into `~/.agents/skills/`.
+
+Codex reads `~/.agents/skills/` directly, including in the VS Code extension. This installation needs no extra copy in `~/.codex/skills/` or plugin installation. Skill changes are picked up for the next turn; the Codex command menu also offers **Force reload skills**. Skills marked `disable-model-invocation: true`, such as `ask-matt`, are available when explicitly invoked. A project-local skill with the same name takes precedence; explicitly reference the central skill path to select this version.
 
 Agents that keep their own folder (for example Claude Code at `~/.claude/skills`, Code Studio at `~/.codestudio/skills`) need a link per skill:
 
