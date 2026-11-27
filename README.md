@@ -13,6 +13,9 @@ They follow the open [Agent Skills](https://agentskills.io) format, so they work
 | [pstack](https://github.com/cursor/plugins/tree/main/pstack) by poteto (Lauren Tan) | 51 skills, including `poteto-mode`, `how`, `why`, `blast-radius`, `unslop` and the `principle-*` set, plus the [pstack guide](docs/guide/README.md) | MIT |
 | [supabase/agent-skills](https://github.com/supabase/agent-skills) | `supabase`, `supabase-postgres-best-practices` | MIT |
 | [vercel-labs/skills](https://github.com/vercel-labs/skills) | `find-skills` | MIT |
+| [bholmesdev/skills](https://github.com/bholmesdev/skills) | `taste-review`, `simplify` | MIT |
+| [bholmesdev/hubble.md](https://github.com/bholmesdev/hubble.md) | `test-desktop-app` (Hubble Electron workflow) | MIT |
+| [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | `vercel-react-best-practices` | MIT |
 | Mine | `loop-site-speed-optimisation` | MIT |
 
 Full license texts are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
@@ -25,6 +28,10 @@ Full license texts are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 - Matt Pocock's 39 current skills match upstream commit [`6f7f7831a625f040a8e06a0e7954826b87ce775a`](https://github.com/mattpocock/skills/commit/6f7f7831a625f040a8e06a0e7954826b87ce775a), downloaded on 2026-11-27. The older `resolving-merge-conflicts` skill is retained for existing callers.
 
 The Blender skill is installed unchanged from upstream commit [`f0ef29385a03de139957e6f700b801cdc00b7e29`](https://github.com/majidmanzarpour/blender-game-skills/commit/f0ef29385a03de139957e6f700b801cdc00b7e29), downloaded on 2026-11-27. Running its asset workflow requires Blender 4.2 or newer and Python with Pillow; a Blender MCP connection is optional.
+
+All five skills in [Ben Holmes's list](https://gist.github.com/bholmesdev/d935f397248ee6f37d402bc292534141) are installed globally: `grill-me`, `taste-review`, `vercel-react-best-practices`, `simplify`, and `test-desktop-app`. The latter four were downloaded on 2026-11-27 from `bholmesdev/skills` at [`81be879`](https://github.com/bholmesdev/skills/commit/81be8791eee5a43f016efcb9230bdceca0ff7e77), `vercel-labs/agent-skills` at [`5a37a63`](https://github.com/vercel-labs/agent-skills/commit/5a37a6329fbad3666c3207392a6a7c0110e92efb), and `bholmesdev/hubble.md` at [`c1cc404`](https://github.com/bholmesdev/hubble.md/commit/c1cc404c27b6850f917efa701beb0916202110dd). The React skill folder follows its declared name, `vercel-react-best-practices`; its contents are unchanged.
+
+`taste-review` needs an authenticated `claude` CLI. `test-desktop-app` is the original Hubble-specific workflow and requires that application's checkout and desktop development commands; adapt it before using it with another Electron app.
 
 ## Install
 

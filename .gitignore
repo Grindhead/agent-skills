@@ -97,6 +97,10 @@ skills/*
 !skills/writing-for-agents/
 !skills/writing-fragments/
 !skills/writing-shape/
+!skills/simplify/
+!skills/taste-review/
+!skills/test-desktop-app/
+!skills/vercel-react-best-practices/
 
 _to_delete/
 *.tgz

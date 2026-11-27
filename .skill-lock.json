@@ -844,6 +844,42 @@
       "skillFolderHash": "20ae271b21390aeed9c57f586e2d8598b423d23d",
       "installedAt": "2026-11-27T08:53:57.885Z",
       "updatedAt": "2026-11-27T08:53:57.885Z"
+    },
+    "test-desktop-app": {
+      "source": "bholmesdev/hubble.md",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/bholmesdev/hubble.md.git",
+      "skillPath": ".agents/skills/test-desktop-app/SKILL.md",
+      "skillFolderHash": "3af8b7fad59783a5c24cadd337bed326451ae623",
+      "installedAt": "2026-11-27T08:58:08.657Z",
+      "updatedAt": "2026-11-27T08:58:08.657Z"
+    },
+    "taste-review": {
+      "source": "bholmesdev/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/bholmesdev/skills.git",
+      "skillPath": "skills/taste-review/SKILL.md",
+      "skillFolderHash": "685d18b93e3deb4e796c96ad8af52b8af9a2277f",
+      "installedAt": "2026-11-27T08:58:08.657Z",
+      "updatedAt": "2026-11-27T08:58:08.657Z"
+    },
+    "simplify": {
+      "source": "bholmesdev/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/bholmesdev/skills.git",
+      "skillPath": "skills/simplify/SKILL.md",
+      "skillFolderHash": "2a318b3c0e4ba1d80785efd1fe2b37ea188947ab",
+      "installedAt": "2026-11-27T08:58:08.657Z",
+      "updatedAt": "2026-11-27T08:58:08.657Z"
+    },
+    "vercel-react-best-practices": {
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/agent-skills.git",
+      "skillPath": "skills/react-best-practices/SKILL.md",
+      "skillFolderHash": "343db72180d05814949fef7d46be96b5c6ee86b3",
+      "installedAt": "2026-11-27T08:58:08.657Z",
+      "updatedAt": "2026-11-27T08:58:08.657Z"
     }
   },
   "dismissed": {
