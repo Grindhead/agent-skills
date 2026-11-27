@@ -9,6 +9,7 @@ They follow the open [Agent Skills](https://agentskills.io) format, so they work
 | Source | Skills | License |
 | --- | --- | --- |
 | [mattpocock/skills](https://github.com/mattpocock/skills) | 39 current engineering, productivity and writing skills plus the retained `resolving-merge-conflicts` skill, such as `tdd`, `code-review`, `diagnosing-bugs`, `grill-me` and `to-spec` | MIT |
+| [majidmanzarpour/blender-game-skills](https://github.com/majidmanzarpour/blender-game-skills) | `blender-image-to-3d`: reference images to rigged, exported Blender game assets | MIT |
 | [pstack](https://github.com/cursor/plugins/tree/main/pstack) by poteto (Lauren Tan) | 51 skills, including `poteto-mode`, `how`, `why`, `blast-radius`, `unslop` and the `principle-*` set, plus the [pstack guide](docs/guide/README.md) | MIT |
 | [supabase/agent-skills](https://github.com/supabase/agent-skills) | `supabase`, `supabase-postgres-best-practices` | MIT |
 | [vercel-labs/skills](https://github.com/vercel-labs/skills) | `find-skills` | MIT |
@@ -22,6 +23,8 @@ Full license texts are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 - pstack's `poteto-mode` and `make-bot-ui` use names with spaces upstream ("Poteto Mode", "Make Bot UI"), which some agents can't invoke. Here they're kebab-case to match their folders.
 - The pstack guide lives in `docs/guide/` so the links from `poteto-help` resolve.
 - Matt Pocock's 39 current skills match upstream commit [`6f7f7831a625f040a8e06a0e7954826b87ce775a`](https://github.com/mattpocock/skills/commit/6f7f7831a625f040a8e06a0e7954826b87ce775a), downloaded on 2026-11-27. The older `resolving-merge-conflicts` skill is retained for existing callers.
+
+The Blender skill is installed unchanged from upstream commit [`f0ef29385a03de139957e6f700b801cdc00b7e29`](https://github.com/majidmanzarpour/blender-game-skills/commit/f0ef29385a03de139957e6f700b801cdc00b7e29), downloaded on 2026-11-27. Running its asset workflow requires Blender 4.2 or newer and Python with Pillow; a Blender MCP connection is optional.
 
 ## Install
 

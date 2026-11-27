@@ -835,6 +835,15 @@
       "skillFolderHash": "6562f61d6af157b109e7e1f61f670966d62218de",
       "installedAt": "2026-11-27T08:36:18.537Z",
       "updatedAt": "2026-11-27T08:36:18.537Z"
+    },
+    "blender-image-to-3d": {
+      "source": "majidmanzarpour/blender-game-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/majidmanzarpour/blender-game-skills.git",
+      "skillPath": "skills/blender-image-to-3d/SKILL.md",
+      "skillFolderHash": "20ae271b21390aeed9c57f586e2d8598b423d23d",
+      "installedAt": "2026-11-27T08:53:57.885Z",
+      "updatedAt": "2026-11-27T08:53:57.885Z"
     }
   },
   "dismissed": {
